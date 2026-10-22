@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import LayoutIndex from "@/layouts/components/layout/Index";
+import Modal from "@/layouts/components/Modal";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -19,8 +21,17 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>{children}</body>
+    <html
+      lang="en"
+      className={`${geistSans.variable} ${geistMono.variable}`}
+      suppressHydrationWarning
+    >
+      <body suppressHydrationWarning>
+        <LayoutIndex>
+          <Modal />
+          {children}
+        </LayoutIndex>
+      </body>
     </html>
   );
 }

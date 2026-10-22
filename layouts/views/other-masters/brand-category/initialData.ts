@@ -1,0 +1,88 @@
+import { BrandCategoryItem } from "./types";
+
+export const INITIAL_BRAND_CATEGORIES: BrandCategoryItem[] = [
+  {
+    id: 1,
+    sNo: 1,
+    brandCategory: "Economy",
+    createdOn: "27/10/2025",
+    status: true,
+  },
+  {
+    id: 2,
+    sNo: 2,
+    brandCategory: "Luxury",
+    createdOn: "27/10/2025",
+    status: true,
+  },
+  {
+    id: 3,
+    sNo: 3,
+    brandCategory: "NA",
+    createdOn: "27/10/2025",
+    status: true,
+  },
+  {
+    id: 4,
+    sNo: 4,
+    brandCategory: "Premium",
+    createdOn: "27/10/2025",
+    status: true,
+  },
+  {
+    id: 5,
+    sNo: 5,
+    brandCategory: "Uber Luxury",
+    createdOn: "27/10/2025",
+    status: true,
+  },
+  {
+    id: 6,
+    sNo: 6,
+    brandCategory: "Mid-Range",
+    createdOn: "28/10/2025",
+    status: true,
+  },
+  {
+    id: 7,
+    sNo: 7,
+    brandCategory: "Standard",
+    createdOn: "29/10/2025",
+    status: true,
+  },
+  {
+    id: 8,
+    sNo: 8,
+    brandCategory: "Bespoke",
+    createdOn: "01/11/2025",
+    status: true,
+  },
+  {
+    id: 9,
+    sNo: 9,
+    brandCategory: "Budget",
+    createdOn: "05/11/2025",
+    status: true,
+  },
+  {
+    id: 10,
+    sNo: 10,
+    brandCategory: "Custom",
+    createdOn: "12/11/2025",
+    status: true,
+  },
+  {
+    id: 11,
+    sNo: 11,
+    brandCategory: "Exclusive Designer",
+    createdOn: "18/11/2025",
+    status: true,
+  },
+  {
+    id: 12,
+    sNo: 12,
+    brandCategory: "Sports Performance",
+    createdOn: "22/11/2025",
+    status: true,
+  },
+];
