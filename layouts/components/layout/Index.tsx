@@ -13,7 +13,13 @@ function SidebarWrapper() {
 // Layout container
 const LayoutIndex = ({ children }: { children: ReactNode }) => {
   return (
-    <Box>
+    <Box
+      sx={{
+        minHeight: "100vh",
+        width: "100%",
+        backgroundColor: "#f8fafc",
+      }}
+    >
       <Suspense fallback={null}>
         <SidebarWrapper />
       </Suspense>

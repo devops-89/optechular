@@ -1,10 +1,10 @@
-import AddFrameView from "@/layouts/views/product-master/frame-master/add/Index";
+import FrameWizardForm from "@/layouts/views/product-master/frame-master/FrameWizardForm";
 
 export const metadata = {
-  title: "Add Frame Master | Optechular",
-  description: "Create a new frame master item with specifications and variations.",
+  title: "Add Frame | Optechular",
+  description: "Add a new frame using the 4-step wizard.",
 };
 
 export default function AddFramePage() {
-  return <AddFrameView />;
+  return <FrameWizardForm mode="add" />;
 }

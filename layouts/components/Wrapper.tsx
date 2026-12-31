@@ -6,9 +6,10 @@ const Wrapper = ({ children }: { children: ReactNode }) => {
     <Box
       sx={{
         marginLeft: { xs: 0, md: "276px" },
-        marginTop: "20px",
         minHeight: "100vh",
+        backgroundColor: "#f8fafc",
         p: { xs: 2, md: 3 },
+        pt: { xs: 2, md: "44px" },
         boxSizing: "border-box",
       }}
     >
